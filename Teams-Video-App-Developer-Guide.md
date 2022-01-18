@@ -1,9 +1,6 @@
 **Summary:**
 - Solution is platform agnostic. It would be identical experience across platform, eg. Windows, macOS.
 
-**Teams JS client SDK API help doc**
-[Link](https://microsoftapc.sharepoint.com/:w:/t/SOXTeams/ERWo83UiscdIsTw1HGgFsdwBgKhRXWaYzimxJHOggedVAQ?e=GwXQOE)
-
 **Teams JS Client SDK for video exensibility**
 [link](https://github.com/OfficeDev/microsoft-teams-library-js/blob/master/src/public/video.ts)
 
@@ -13,7 +10,7 @@
 
 **Sample app**
 - 
-- github Link: https://github.com/wcpeter1988/Teams-VideoApp-example/tree/master/app/wasm_files
+- github Link: https://github.com/microsoft/teams-videoapp-sample/app
 
 
 
@@ -122,8 +119,6 @@ Manifest updates - when app developers intends to modify apps, scenarios for exa
 - Add new filters
 - Remove previous filters
 - Update icons for existing filters
-
-
 
 **Video App submission and Update process During Trial**
 - Test your changes on a test site instead of making any changes on production server without notice of MS team.
