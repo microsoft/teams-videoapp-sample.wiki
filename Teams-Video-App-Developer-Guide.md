@@ -9,7 +9,6 @@
 - Format: Only NV12 is supported. RGB(A) is not supported. Sample app has provided sample code for video format conversion between NV12 and RGB(A) .
 
 **Sample app**
-- 
 - github Link: https://github.com/microsoft/teams-videoapp-sample/app
 
 
