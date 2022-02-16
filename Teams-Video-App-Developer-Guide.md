@@ -15,7 +15,7 @@
 
 **Test app**
 - This test app simulates Teams client meeting environment with video extensibility enabled.
-- Download for video extensibility: https://microsoftapc-my.sharepoint.com/:u:/g/personal/zhouminliang_microsoft_com/Ef2APBTPa1JIpS6HPYhkOCsBauqA-0vZXsQbhLaaKwQRTA?e=cF3LAW
+- Download for video extensibility: [link](https://github.com/microsoft/teams-videoapp-sample/tree/main/test-app)
 - How to use: refer to **README.md** inside of the folder.
 
 
